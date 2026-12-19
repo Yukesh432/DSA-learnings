@@ -9,7 +9,7 @@ class LinkedList:
         self.head= None
 
     def findLength(self):
-        length= 0
+        length = 0
         current= self.head
 
         while current:
@@ -51,7 +51,8 @@ class LinkedList:
 
 
 head= Node(22)
-head.next= Node(33)
+breakpoint()
+# head.next= Node(33)
 # head.next.next= Node(44)
 
 # second= Node(33)
