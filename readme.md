@@ -75,24 +75,7 @@ PYTHONBREAKPOINT=0 python3 sorting-algorithm/quick_sort.py
 | Fibonacci sequence | [fibonacci.py](fibonacci.py) | Iterative |
 | Sums of adjacent elements | [consecutive_sum.py](consecutive_sum.py) | Single pass, O(n) |
 
-## Python basics
 
-| Topic | Code |
-| --- | --- |
-| Abstract classes | [abc.py](pythonBasics/abc.py) |
-| First-class functions, custom `map` and `zip` | [firstclassfunction.py](pythonBasics/firstclassfunction.py) |
-| Closures and `nonlocal` | [closures.py](pythonBasics/closures.py)‡ |
-| Decorators | [decorators.py](pythonBasics/decorators.py) |
-| Iterators and generators | [iterator.py](iterator.py) |
-| `namedtuple` and sequence types | [collectionss.py](pythonBasics/collectionss.py) |
-| Static and dynamic typing | [typecheck.py](pythonBasics/typecheck.py)‡ |
-| Data validation with Pydantic | [pydanticDatavalidation.py](pythonBasics/pydanticDatavalidation.py)‡ |
-| Threads | [multithreadingg.py](pythonBasics/multithreadingg.py) |
-| Thread pools | [threadPool.py](pythonBasics/threadPool.py) |
-| `os` and `shutil` | [osmodule.py](osmodule.py) |
-| AWS Lambda handler | [lambdaa.py](cloudd/lambdaa.py) |
-
-‡ Ends with an error on purpose, to show what goes wrong.
 
 ## Notes
 
@@ -148,11 +131,3 @@ Whether P equals NP is still an open question.
 - [ ] [Longest palindromic substring](longestPalindromeSubstring.py) and [remove duplicates](removeDuplicates.py) (problem statements only)
 - [ ] Longest common *subsequence* with dynamic programming ([LCS.py](LCS.py) describes it but finds the longest common substring)
 - [ ] [osmodule.py](osmodule.py) stops partway because it copies `sortbylen.py`, which is not in the repo
-
-**Planned**
-
-- [ ] Stack
-- [ ] Linear, interpolation and brute-force search, and binary search on a sorted list
-- [ ] Monte Carlo tree search
-- [ ] Permutation sort
-- [ ] AVL trees and B-trees
